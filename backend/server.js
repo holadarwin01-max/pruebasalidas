@@ -2,11 +2,16 @@
 // Aplicación: xempleados-verificacion-app
 
 const express = require('express');
+const rutasRegistros = require('./rutas-registros');
+const rutasVerificacion = require('./rutas-verificacion');
 
 const app = express();
 const PORT = 3000;
 
 app.use(express.json());
+
+app.use('/registros', rutasRegistros);
+app.use('/verificacion', rutasVerificacion);
 
 app.get('/', (req, res) => {
   res.json({
