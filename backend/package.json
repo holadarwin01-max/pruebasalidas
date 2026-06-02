@@ -1,0 +1,13 @@
+{
+  "name": "pruebasalidas-backend",
+  "version": "1.0.0",
+  "description": "Backend inicial para xempleados-verificacion-app",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js",
+    "dev": "node servidor.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
