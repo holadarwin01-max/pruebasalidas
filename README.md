@@ -16,3 +16,13 @@ xempleados-verificacion-app
 - La cédula de cada exempleado debe ser única en todo el sistema.
 - Los registros creados por User quedan pendientes de verificación.
 - Solo MVP puede verificar, rechazar o marcar registros como requiere revisión.
+
+## Backend
+
+El backend está ubicado en la carpeta `backend`.
+
+### Instalar dependencias
+
+```bash
+cd backend
+npm install
