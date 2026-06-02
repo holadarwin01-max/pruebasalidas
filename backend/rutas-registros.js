@@ -3,10 +3,8 @@
 const express = require('express');
 const router = express.Router();
 
-// Lista temporal de registros en memoria
 const registros = [];
 
-// Obtener todos los registros
 router.get('/', (req, res) => {
   res.json({
     message: 'Lista de registros',
@@ -14,7 +12,6 @@ router.get('/', (req, res) => {
   });
 });
 
-// Crear un nuevo registro
 router.post('/', (req, res) => {
   const {
     cedula,
